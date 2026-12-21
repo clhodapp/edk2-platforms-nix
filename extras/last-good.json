@@ -1,74 +1,74 @@
 {
   "x86_64-linux": {
     "intel-acpi-debug-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-asf-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-beep-debug-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-logo-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-network-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-platform-payload-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-post-code-debug-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-s3-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-smbios-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-spcr-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-template-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-usb3-debug-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     },
     "intel-usb3-debug-feature": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
       "edk2Version": "202608"
     },
     "intel-virtual-keyboard-feature-unstable": {
-      "flake": "github:clhodapp/edk2-platforms-nix/336ac618995a68a39384a56fb5f31399154dfb52",
-      "commit": "336ac618995a68a39384a56fb5f31399154dfb52",
-      "edk2Version": "0-unstable-20261214"
+      "flake": "github:clhodapp/edk2-platforms-nix/abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "commit": "abe673d15eaf1053fbadd113c455d4267672bf4f",
+      "edk2Version": "0-unstable-20261221"
     }
   }
 }
